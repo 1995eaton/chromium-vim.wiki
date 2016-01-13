@@ -25,3 +25,15 @@ yankText(link) -> {{
 }}
 map zy createScriptHint(yankText)
 ```
+
+##### Copy the current tab title to the Clipboard
+
+Put this in your cVimrc:
+
+```
+copyCurrentTabTitle -> {{
+  Status.setMessage(document.title,3);
+  Clipboard.copy(document.title);
+}}
+map yt :call copyCurrentTabTitle<CR>
+```
