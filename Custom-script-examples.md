@@ -40,10 +40,11 @@ map yt :call copyCurrentTabTitle<CR>
 
 ##### Open link in incognito mode
 
+```
 openLinkIncognito(link) -> {{
 var value = "call :tabopen " + link.href + " |<CR>"
 Mappings.parseLine(value);
 }}
 
 map onf createScriptHint(openLinkIncognito)
-
+```
