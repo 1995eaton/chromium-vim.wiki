@@ -1,5 +1,7 @@
 Share your useful user defined scripts here!
 
+[Find more .cvimrc scripts on github](https://github.com/search?utf8=%E2%9C%93&q=filename%3A.cvimrc&type=Code&ref=searchresults)
+
 ##### Open an IPython notebook `*.ipynb` file from Github on nbviewer.ipython.org
 
 Lifted from https://github.com/jiffyclub/open-in-nbviewer
